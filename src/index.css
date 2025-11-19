@@ -1,0 +1,110 @@
+/* Page Background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #3E2723; /* dark nude */
+  color: #F5F5DC; /* light beige text */
+  margin: 0;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+header h1 {
+  color: #FFE0B2; /* bold cream header */
+  font-weight: 800; /* make bold */
+  font-size: 2.5rem;
+}
+header p {
+  color: #F5F5DC;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* Section Titles */
+h2 {
+  margin-top: 30px;
+  color: #FFE0B2; /* bold cream headings */
+  border-bottom: 2px solid #FFB74D; /* underline in soft orange */
+  display: inline-block;
+  padding-bottom: 4px;
+  font-weight: 700;
+}
+
+/* Menu Cards */
+.menu-card {
+  background: #5D4037; /* slightly lighter nude */
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(255, 183, 77, 0.4); /* orange shadow on hover */
+}
+
+/* Dish Name */
+.menu-card h3 {
+  color: #FFE0B2; /* bold cream */
+  font-weight: 700;
+}
+
+/* Description */
+.menu-card p {
+  color: #F5F5DC; /* light beige */
+}
+
+/* Price */
+.menu-card p strong {
+  color: #FFB74D; /* soft orange */
+  font-weight: 600;
+}
+
+/* Vegetarian Badge */
+.veg-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  background-color: #81C784; /* green */
+  color: white;
+  font-size: 0.75rem;
+  border-radius: 12px;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+/* Order Button */
+.order-btn {
+  padding: 8px 16px;
+  background-color: #FF8A65; /* coral button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.order-btn:hover {
+  background-color: #E64A19; /* dark coral hover */
+}
+
+/* Restaurant Info Section */
+section {
+  margin-top: 40px;
+  background: #4E342E; /* slightly lighter nude */
+  padding: 15px;
+  border-radius: 12px;
+  color: #F5F5DC;
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+  text-align: center;
+  color: #D7CCC8; /* light beige */
+}
